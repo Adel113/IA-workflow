@@ -1,0 +1,12 @@
+Objet: Demande de devis CRM
+De: Camille Durand <camille@example.com>
+A: contact@demo.local
+Date: Wed, 18 Mar 2026 23:32:19 GMT
+
+Bonjour,
+
+Nous souhaitons obtenir un devis pour automatiser le tri de nos emails clients.
+Merci de nous rappeler rapidement.
+
+Camille Durand
+camille@example.com

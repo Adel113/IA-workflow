@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1485 >>
+stream
+BT
+/F1 11 Tf
+50 790 Td
+14 TL
+(Synthese du traitement automatise) Tj
+T* () Tj
+T* (Processus: cc198b2d-3d15-4ae8-bc60-3547f4a54984) Tj
+T* (Date: 2026-04-02T11:01:13.060Z) Tj
+T* (Document source: cc198b2d-3d15-4ae8-bc60-3547f4a54984-19d4e0fb35d16ec9-Demander.txt) Tj
+T* () Tj
+T* (Contact) Tj
+T* (Nom: Jean Dupont) Tj
+T* (Email: jean.dupont@email.com) Tj
+T* (Telephone: Non renseigne) Tj
+T* (Entreprise: le d) Tj
+T* () Tj
+T* (Demande) Tj
+T* (Objet: Demander) Tj
+T* (Type: devis) Tj
+T* (Priorite: normale) Tj
+T* (Date limite: Non detectee) Tj
+T* () Tj
+T* (Resume) Tj
+T* (Demande de devis pour le developpement dune application web incluant creation de) Tj
+T* (compte, consultation en temps reel, generation de rapports PDF et integration dune) Tj
+T* (API externe, avec demarrage debut mai, duree 2 a 3 mois.) Tj
+T* () Tj
+T* (Actions recommandees) Tj
+T* (- Demander un devis detaille) Tj
+T* (- Evaluer les exigences fonctionnelles) Tj
+T* (- Planifier la mise en route debut mai) Tj
+T* () Tj
+T* (Entites extraites) Tj
+T* (- project: developpement d'une application web) Tj
+T* (- feature: creation de compte et connexion) Tj
+T* (- feature: consultation de donnees en temps reel) Tj
+T* (- feature: generation de rapports PDF) Tj
+T* (- integration: API externe) Tj
+T* (- date: debut mai) Tj
+T* (- duration: 2 a 3 mois) Tj
+T* (- contact_name: Jean Dupont) Tj
+T* (- contact_email: adelsidiahmed2020@gmail.com) Tj
+T* (- company: le d) Tj
+T* (- request_type: devis) Tj
+T* (- priority: normale) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000001722 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1848
+%%EOF

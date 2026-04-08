@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1233 >>
+stream
+BT
+/F1 11 Tf
+50 790 Td
+14 TL
+(Synthese du traitement automatise) Tj
+T* () Tj
+T* (Processus: a08db5b0-c76a-4fdf-89d8-024f90b94df9) Tj
+T* (Date: 2026-03-18T23:32:20.350Z) Tj
+T* (Document source: a08db5b0-c76a-4fdf-89d8-024f90b94df9-abc123-Demande-de-devis-CRM.txt) Tj
+T* () Tj
+T* (Contact) Tj
+T* (Nom: Camille Durand) Tj
+T* (Email: camille@example.com) Tj
+T* (Telephone: Non renseigne) Tj
+T* (Entreprise: automatiser le tri de nos emails clients) Tj
+T* () Tj
+T* (Demande) Tj
+T* (Objet: Demande de devis CRM) Tj
+T* (Type: devis) Tj
+T* (Priorite: moyenne) Tj
+T* (Date limite: Non detectee) Tj
+T* () Tj
+T* (Resume) Tj
+T* (De: Camille Durand <camille@example.com> A: contact@demo.local Date: Wed, 18 Mar 2026) Tj
+T* (23:32:19 GMT Nous souhaitons obtenir un devis pour automatiser le tri de nos emails) Tj
+T* (clients. Camille Durand camille@example.com) Tj
+T* () Tj
+T* (Actions recommandees) Tj
+T* (- Journaliser le traitement pour audit.) Tj
+T* (- Transmettre la demande a l'equipe commerciale.) Tj
+T* () Tj
+T* (Entites extraites) Tj
+T* (- contact_name: Camille Durand) Tj
+T* (- contact_email: camille@example.com) Tj
+T* (- company: automatiser le tri de nos emails clients) Tj
+T* (- request_type: devis) Tj
+T* (- priority: moyenne) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000001470 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1596
+%%EOF

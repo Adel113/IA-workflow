@@ -1,0 +1,14 @@
+{
+  "name": "agent-ia-workflow-automatise",
+  "version": "1.0.0",
+  "description": "Prototype autonome d'un agent de workflow IA pour traitement documentaire",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.97",
+    "pdfjs-dist": "^5.6.205",
+    "tesseract.js": "^7.0.0"
+  }
+}

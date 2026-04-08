@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent IA Workflow Automatise</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hero">
+        <p class="eyebrow">Processus metier augmente par l'IA</p>
+        <h1>Agent IA Workflow Automatise</h1>
+        <p class="intro">
+          Demonstration d'un agent capable de receptionner un document,
+          produire une extraction JSON structuree, valider les donnees cote
+          serveur, enregistrer le resultat, generer un PDF et journaliser
+          chaque etape.
+        </p>
+        <div class="hero-grid">
+          <article class="hero-card">
+            <span>1</span>
+            <strong>Reception</strong>
+            <p>Le document source est saisi dans l'interface ou charge depuis Gmail.</p>
+          </article>
+          <article class="hero-card">
+            <span>2</span>
+            <strong>Extraction</strong>
+            <p>Le moteur construit un JSON pret a etre valide.</p>
+          </article>
+          <article class="hero-card">
+            <span>3</span>
+            <strong>Actions</strong>
+            <p>La base locale et le document PDF sont mis a jour.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <div class="panel composer">
+          <div class="panel-header">
+            <div>
+              <p class="panel-kicker">Entree</p>
+              <h2>Document a traiter</h2>
+            </div>
+            <button id="sampleBtn" class="ghost-button" type="button">
+              Charger un exemple
+            </button>
+          </div>
+
+          <form id="workflowForm">
+            <label class="field">
+              <span>Fichier a importer</span>
+              <input
+                id="fileInput"
+                name="fileInput"
+                type="file"
+                accept=".txt,.eml,.pdf,.png,.jpg,.jpeg,.webp,.bmp,.gif,text/plain,message/rfc822,application/pdf,image/*"
+              />
+              <small class="field-help">
+                Formats supportes: TXT, EML, PDF et images. Les PDF scannes et
+                les images sont lus via OCR local. Si un fichier est selectionne,
+                il est prioritaire sur le texte colle.
+              </small>
+              <p id="fileNotice" class="file-notice">Aucun fichier selectionne.</p>
+            </label>
+
+            <label class="field">
+              <span>Nom du document</span>
+              <input id="filename" name="filename" type="text" value="email-simule.txt" />
+            </label>
+
+            <label class="field">
+              <span>Contenu source</span>
+              <textarea
+                id="content"
+                name="content"
+                rows="16"
+                placeholder="Collez ici un email, une demande client ou un texte metier a analyser, ou importez directement un fichier."
+              ></textarea>
+            </label>
+
+            <div class="actions">
+              <button id="submitBtn" class="primary-button" type="submit">
+                Lancer le workflow
+              </button>
+              <p id="statusLine" class="status-line" aria-live="polite">
+                En attente d'un document.
+              </p>
+            </div>
+
+            <div class="provider-status">
+              <span class="provider-label">Moteur utilise</span>
+              <div id="providerBadge" class="provider-badge provider-badge--pending">
+                En attente d'un traitement
+              </div>
+              <p id="providerHint" class="provider-hint">
+                Le badge indiquera si l'extraction a ete faite par Groq ou par le moteur local. L'OCR local intervient en amont pour les images et PDF scannes.
+              </p>
+            </div>
+          </form>
+        </div>
+
+        <div class="results">
+          <section class="panel gmail-panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-kicker">Connecteur</p>
+                <h2>Boite Gmail</h2>
+              </div>
+              <div class="gmail-actions">
+                <button id="gmailConnectBtn" class="primary-button" type="button">
+                  Connecter Gmail
+                </button>
+                <button id="gmailRefreshBtn" class="ghost-button" type="button">
+                  Rafraichir
+                </button>
+                <button id="gmailDisconnectBtn" class="danger-button" type="button">
+                  Deconnecter
+                </button>
+              </div>
+            </div>
+            <p id="gmailStatusLine" class="status-line" aria-live="polite">
+              Gmail n'est pas encore connecte a l'application.
+            </p>
+            <div
+              id="gmailList"
+              class="gmail-list scroll-region"
+              tabindex="0"
+              aria-label="Liste des emails Gmail"
+            >
+              <p class="empty-state">Connectez Gmail pour afficher vos derniers emails.</p>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-kicker">Sortie</p>
+                <h2>Extraction structuree</h2>
+              </div>
+            </div>
+            <pre
+              id="jsonOutput"
+              class="code-block scroll-region"
+              tabindex="0"
+              aria-label="Extraction JSON structuree"
+            >Aucun traitement lance.</pre>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-kicker">Controle</p>
+                <h2>Validation serveur</h2>
+              </div>
+            </div>
+            <div
+              id="validationOutput"
+              class="stacked-output scroll-region"
+              tabindex="0"
+              aria-label="Validation serveur"
+            ></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-kicker">Audit</p>
+                <h2>Journal du workflow</h2>
+              </div>
+            </div>
+            <div
+              id="timelineOutput"
+              class="timeline scroll-region"
+              tabindex="0"
+              aria-label="Journal du workflow"
+            ></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="panel-kicker">Persiste</p>
+                <h2>Documents recents</h2>
+              </div>
+            </div>
+            <div
+              id="recordsOutput"
+              class="records scroll-region"
+              tabindex="0"
+              aria-label="Documents recents"
+            ></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

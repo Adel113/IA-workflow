@@ -1,0 +1,43 @@
+Objet: Demande de devis – Développement d’une application web
+De: Adel Sidi Ahmed <adelsidiahmed2020@gmail.com>
+A: Adel Sidi Ahmed <adelsidiahmed2020@gmail.com>
+Date: Thu, 19 Mar 2026 05:52:40 +0100
+
+Bonjour,
+
+Je me permets de vous contacter afin d’obtenir un devis pour le
+développement d’une application web.
+
+Nous sommes une petite entreprise spécialisée dans le coaching sportif et
+nous souhaitons mettre en place une plateforme permettant à nos clients de
+suivre leurs programmes personnalisés.
+
+Voici les principales fonctionnalités attendues :
+
+- Création de comptes utilisateurs
+- Gestion de programmes sportifs personnalisés
+- Suivi des performances (sans tableau de bord avancé)
+- Interface simple et responsive
+
+Nous aimerions également intégrer une fonctionnalité permettant d’importer
+des documents (PDF) contenant des programmes.
+
+Informations complémentaires :
+
+- Budget estimé : 5 000 à 8 000 euros
+- Délai souhaité : 2 à 3 mois
+- Technologie préférée : à définir selon vos recommandations
+
+Merci de bien vouloir nous indiquer :
+
+- Une estimation tarifaire
+- Les délais de réalisation
+- Les technologies que vous préconisez
+
+Dans l’attente de votre retour.
+
+Cordialement,
+Julien Martin
+Responsable – FitCoach Pro
+julien.martin@fitcoachpro.fr
+06 12 34 56 78

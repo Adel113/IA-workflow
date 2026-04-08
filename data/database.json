@@ -1,0 +1,1292 @@
+{
+  "updatedAt": "2026-04-02T11:01:13.062Z",
+  "records": [
+    {
+      "id": "cc198b2d-3d15-4ae8-bc60-3547f4a54984",
+      "createdAt": "2026-04-02T11:01:13.060Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "cc198b2d-3d15-4ae8-bc60-3547f4a54984-19d4e0fb35d16ec9-Demander.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\cc198b2d-3d15-4ae8-bc60-3547f4a54984-19d4e0fb35d16ec9-Demander.txt",
+        "relativeUrl": "/documents/cc198b2d-3d15-4ae8-bc60-3547f4a54984-19d4e0fb35d16ec9-Demander.txt"
+      },
+      "contact": {
+        "name": "Jean Dupont",
+        "email": "jean.dupont@email.com",
+        "phone": null,
+        "company": "le d"
+      },
+      "request": {
+        "subject": "Demander",
+        "type": "devis",
+        "priority": "normale",
+        "summary": "Demande de devis pour le développement d’une application web incluant création de compte, consultation en temps réel, génération de rapports PDF et intégration d’une API externe, avec démarrage début mai, durée 2 à 3 mois.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "project",
+          "value": "développement d'une application web"
+        },
+        {
+          "type": "feature",
+          "value": "création de compte et connexion"
+        },
+        {
+          "type": "feature",
+          "value": "consultation de données en temps réel"
+        },
+        {
+          "type": "feature",
+          "value": "génération de rapports PDF"
+        },
+        {
+          "type": "integration",
+          "value": "API externe"
+        },
+        {
+          "type": "date",
+          "value": "début mai"
+        },
+        {
+          "type": "duration",
+          "value": "2 à 3 mois"
+        },
+        {
+          "type": "contact_name",
+          "value": "Jean Dupont"
+        },
+        {
+          "type": "contact_email",
+          "value": "adelsidiahmed2020@gmail.com"
+        },
+        {
+          "type": "company",
+          "value": "le d"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Demander un devis détaillé",
+        "Évaluer les exigences fonctionnelles",
+        "Planifier la mise en route début mai"
+      ],
+      "confidenceScore": 0.9,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.01640341,
+          "prompt_tokens": 933,
+          "prompt_time": 0.048847111,
+          "completion_tokens": 619,
+          "completion_time": 0.659089156,
+          "total_tokens": 1552,
+          "total_time": 0.707936267,
+          "completion_tokens_details": {
+            "reasoning_tokens": 383
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "cc198b2d-3d15-4ae8-bc60-3547f4a54984-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\cc198b2d-3d15-4ae8-bc60-3547f4a54984-synthese.pdf",
+        "relativeUrl": "/documents/cc198b2d-3d15-4ae8-bc60-3547f4a54984-synthese.pdf"
+      }
+    },
+    {
+      "id": "f810009b-21bd-4012-a29f-b1d432245e93",
+      "createdAt": "2026-04-02T11:00:20.810Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "f810009b-21bd-4012-a29f-b1d432245e93-19d4e0fb35d16ec9-Demander.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\f810009b-21bd-4012-a29f-b1d432245e93-19d4e0fb35d16ec9-Demander.txt",
+        "relativeUrl": "/documents/f810009b-21bd-4012-a29f-b1d432245e93-19d4e0fb35d16ec9-Demander.txt"
+      },
+      "contact": {
+        "name": "Jean Dupont",
+        "email": "jean.dupont@email.com",
+        "phone": null,
+        "company": "le d"
+      },
+      "request": {
+        "subject": "Demander",
+        "type": "devis",
+        "priority": "moyenne",
+        "summary": "Demande de devis pour le développement d'une application web comprenant création de compte, consultation en temps réel, génération de rapports PDF, et intégration d'une API externe, début en début mai, durée estimée 2‑3 mois.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "projectScope",
+          "value": "développement d'une application web avec création compte, consultation temps réel, rapports PDF, intégration API"
+        },
+        {
+          "type": "projectStartDate",
+          "value": "début mai"
+        },
+        {
+          "type": "projectDuration",
+          "value": "2-3 mois"
+        },
+        {
+          "type": "contact_name",
+          "value": "Jean Dupont"
+        },
+        {
+          "type": "contact_email",
+          "value": "adelsidiahmed2020@gmail.com"
+        },
+        {
+          "type": "company",
+          "value": "le d"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Évaluer la faisabilité du projet",
+        "Établir un devis détaillé",
+        "Proposer un planning de développement"
+      ],
+      "confidenceScore": 0.92,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.016624508,
+          "prompt_tokens": 940,
+          "prompt_time": 0.06008574,
+          "completion_tokens": 746,
+          "completion_time": 0.806561277,
+          "total_tokens": 1686,
+          "total_time": 0.866647017,
+          "completion_tokens_details": {
+            "reasoning_tokens": 547
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "f810009b-21bd-4012-a29f-b1d432245e93-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\f810009b-21bd-4012-a29f-b1d432245e93-synthese.pdf",
+        "relativeUrl": "/documents/f810009b-21bd-4012-a29f-b1d432245e93-synthese.pdf"
+      }
+    },
+    {
+      "id": "bb2dd66d-d199-4331-8c61-26fb366cff8c",
+      "createdAt": "2026-03-31T19:41:58.818Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "bb2dd66d-d199-4331-8c61-26fb366cff8c-Capture-d-cran-2026-03-31-204139.png",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\bb2dd66d-d199-4331-8c61-26fb366cff8c-Capture-d-cran-2026-03-31-204139.png",
+        "relativeUrl": "/documents/bb2dd66d-d199-4331-8c61-26fb366cff8c-Capture-d-cran-2026-03-31-204139.png"
+      },
+      "contact": {
+        "name": "Jean Dupont",
+        "email": "jean.dupont@email.com",
+        "phone": null,
+        "company": "le d"
+      },
+      "request": {
+        "subject": "Demande de devis pour développement d'application web",
+        "type": "devis",
+        "priority": "moyenne",
+        "summary": "Client demande un devis pour développer une plateforme web avec création de compte, connexion, consultation en temps réel, génération de PDF, intégration API, début mai 2026, durée 2 à 3 mois.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "application",
+          "value": "développement d'application web"
+        },
+        {
+          "type": "feature",
+          "value": "création de compte"
+        },
+        {
+          "type": "feature",
+          "value": "connexion"
+        },
+        {
+          "type": "feature",
+          "value": "consultation de données en temps réel"
+        },
+        {
+          "type": "feature",
+          "value": "génération de rapports PDF"
+        },
+        {
+          "type": "integration",
+          "value": "API externe"
+        },
+        {
+          "type": "start_date",
+          "value": "début mai 2026"
+        },
+        {
+          "type": "duration",
+          "value": "2 à 3 mois"
+        },
+        {
+          "type": "contact_name",
+          "value": "Jean Dupont"
+        },
+        {
+          "type": "contact_email",
+          "value": "jean.dupont@email.com"
+        },
+        {
+          "type": "company",
+          "value": "le d"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Évaluer les exigences techniques",
+        "Préparer un devis détaillé",
+        "Planifier une réunion de cadrage"
+      ],
+      "confidenceScore": 0.9,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.015887314,
+          "prompt_tokens": 859,
+          "prompt_time": 0.046313282,
+          "completion_tokens": 613,
+          "completion_time": 0.638492644,
+          "total_tokens": 1472,
+          "total_time": 0.684805926,
+          "completion_tokens_details": {
+            "reasoning_tokens": 367
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "bb2dd66d-d199-4331-8c61-26fb366cff8c-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\bb2dd66d-d199-4331-8c61-26fb366cff8c-synthese.pdf",
+        "relativeUrl": "/documents/bb2dd66d-d199-4331-8c61-26fb366cff8c-synthese.pdf"
+      }
+    },
+    {
+      "id": "7984393c-aca8-4c3a-9b85-db2eee3b24c8",
+      "createdAt": "2026-03-26T11:02:30.038Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "7984393c-aca8-4c3a-9b85-db2eee3b24c8-19d2a0625d86167b-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\7984393c-aca8-4c3a-9b85-db2eee3b24c8-19d2a0625d86167b-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "relativeUrl": "/documents/7984393c-aca8-4c3a-9b85-db2eee3b24c8-19d2a0625d86167b-Demande-de-devis-D-veloppement-d-une-application.txt"
+      },
+      "contact": {
+        "name": "Jean Dupont",
+        "email": "jean.dupont@email.com",
+        "phone": "06 12 34 56 78",
+        "company": "le d"
+      },
+      "request": {
+        "subject": "Demande de devis – Développement d’une application web",
+        "type": "devis",
+        "priority": "normale",
+        "summary": "Demande de devis pour une application web avec création de compte, consultation temps réel, rapports PDF, intégration d'une API. Projet début mai, durée 2-3 mois.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "project_name",
+          "value": "Développement d’une application web"
+        },
+        {
+          "type": "email",
+          "value": "jean.dupont@email.com"
+        },
+        {
+          "type": "phone",
+          "value": "06 12 34 56 78"
+        },
+        {
+          "type": "start_date",
+          "value": "2026-05-01"
+        },
+        {
+          "type": "duration_months",
+          "value": "2-3"
+        },
+        {
+          "type": "contact_name",
+          "value": "Jean Dupont"
+        },
+        {
+          "type": "contact_email",
+          "value": "adelsidiahmed2020@gmail.com"
+        },
+        {
+          "type": "contact_phone",
+          "value": "0612345678"
+        },
+        {
+          "type": "company",
+          "value": "le d"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Confirmer la réception de la demande",
+        "Planifier une réunion pour préciser les exigences",
+        "Émettre un devis détaillé"
+      ],
+      "confidenceScore": 0.95,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.015529275,
+          "prompt_tokens": 969,
+          "prompt_time": 0.05243581,
+          "completion_tokens": 868,
+          "completion_time": 0.923307389,
+          "total_tokens": 1837,
+          "total_time": 0.975743199,
+          "completion_tokens_details": {
+            "reasoning_tokens": 637
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "7984393c-aca8-4c3a-9b85-db2eee3b24c8-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\7984393c-aca8-4c3a-9b85-db2eee3b24c8-synthese.pdf",
+        "relativeUrl": "/documents/7984393c-aca8-4c3a-9b85-db2eee3b24c8-synthese.pdf"
+      }
+    },
+    {
+      "id": "efeeeadf-9bd1-4ce4-8f4d-b2b5356e0559",
+      "createdAt": "2026-03-19T04:53:11.446Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "efeeeadf-9bd1-4ce4-8f4d-b2b5356e0559-19d0624e6b94e1ba-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\efeeeadf-9bd1-4ce4-8f4d-b2b5356e0559-19d0624e6b94e1ba-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "relativeUrl": "/documents/efeeeadf-9bd1-4ce4-8f4d-b2b5356e0559-19d0624e6b94e1ba-Demande-de-devis-D-veloppement-d-une-application.txt"
+      },
+      "contact": {
+        "name": "Julien Martin",
+        "email": "julien.martin@fitcoachpro.fr",
+        "phone": "06 12 34 56 78",
+        "company": "FitCoach Pro"
+      },
+      "request": {
+        "subject": "Demande de devis – Développement d’une application web",
+        "type": "devis",
+        "priority": "normale",
+        "summary": "Demande d’un devis pour une application web de coaching sportif avec création de comptes, programmes personnalisés, suivi de performances et import PDF, délai de 2 à 3 mois.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "budget",
+          "value": "5 000 à 8 000 euros"
+        },
+        {
+          "type": "deadline",
+          "value": "2 à 3 mois"
+        },
+        {
+          "type": "technology",
+          "value": "à définir selon vos recommandations"
+        },
+        {
+          "type": "feature",
+          "value": "Création de comptes utilisateurs"
+        },
+        {
+          "type": "feature",
+          "value": "Gestion de programmes sportifs personnalisés"
+        },
+        {
+          "type": "feature",
+          "value": "Suivi des performances (sans tableau de bord avancé)"
+        },
+        {
+          "type": "feature",
+          "value": "Interface simple et responsive"
+        },
+        {
+          "type": "feature",
+          "value": "Import de documents PDF"
+        },
+        {
+          "type": "contact_name",
+          "value": "Julien Martin"
+        },
+        {
+          "type": "contact_email",
+          "value": "adelsidiahmed2020@gmail.com"
+        },
+        {
+          "type": "contact_phone",
+          "value": "0612345678"
+        },
+        {
+          "type": "company",
+          "value": "Gmail"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Évaluer les besoins détaillés",
+        "Établir une estimation tarifaire",
+        "Proposer un planning de réalisation"
+      ],
+      "confidenceScore": 0.9,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.015619377,
+          "prompt_tokens": 1059,
+          "prompt_time": 0.064142937,
+          "completion_tokens": 580,
+          "completion_time": 0.621258215,
+          "total_tokens": 1639,
+          "total_time": 0.685401152,
+          "completion_tokens_details": {
+            "reasoning_tokens": 315
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "efeeeadf-9bd1-4ce4-8f4d-b2b5356e0559-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\efeeeadf-9bd1-4ce4-8f4d-b2b5356e0559-synthese.pdf",
+        "relativeUrl": "/documents/efeeeadf-9bd1-4ce4-8f4d-b2b5356e0559-synthese.pdf"
+      }
+    },
+    {
+      "id": "8fbc5371-e7df-4ee3-b195-fa87b79a52e2",
+      "createdAt": "2026-03-19T04:53:01.057Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "8fbc5371-e7df-4ee3-b195-fa87b79a52e2-19d0624e6b94e1ba-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\8fbc5371-e7df-4ee3-b195-fa87b79a52e2-19d0624e6b94e1ba-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "relativeUrl": "/documents/8fbc5371-e7df-4ee3-b195-fa87b79a52e2-19d0624e6b94e1ba-Demande-de-devis-D-veloppement-d-une-application.txt"
+      },
+      "contact": {
+        "name": "Julien Martin",
+        "email": "julien.martin@fitcoachpro.fr",
+        "phone": "06 12 34 56 78",
+        "company": "FitCoach Pro"
+      },
+      "request": {
+        "subject": "Demande de devis – Développement d’une application web",
+        "type": "devis",
+        "priority": "normale",
+        "summary": "Demande de devis pour le développement d'une application web de coaching sportif.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "budget",
+          "value": "5 000 à 8 000 euros"
+        },
+        {
+          "type": "deadline",
+          "value": "2 à 3 mois"
+        },
+        {
+          "type": "technology",
+          "value": "à définir selon vos recommandations"
+        },
+        {
+          "type": "feature",
+          "value": "Création de comptes utilisateurs"
+        },
+        {
+          "type": "feature",
+          "value": "Gestion de programmes sportifs personnalisés"
+        },
+        {
+          "type": "feature",
+          "value": "Suivi des performances (sans tableau de bord avancé)"
+        },
+        {
+          "type": "feature",
+          "value": "Interface simple et responsive"
+        },
+        {
+          "type": "feature",
+          "value": "Importer des documents (PDF) contenant des programmes"
+        },
+        {
+          "type": "contact_name",
+          "value": "Julien Martin"
+        },
+        {
+          "type": "contact_email",
+          "value": "adelsidiahmed2020@gmail.com"
+        },
+        {
+          "type": "contact_phone",
+          "value": "0612345678"
+        },
+        {
+          "type": "company",
+          "value": "Gmail"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Évaluer les besoins techniques",
+        "Proposer un devis détaillé",
+        "Confirmer les délais de réalisation"
+      ],
+      "confidenceScore": 0.9,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.016585351,
+          "prompt_tokens": 1062,
+          "prompt_time": 0.071952298,
+          "completion_tokens": 807,
+          "completion_time": 0.840483791,
+          "total_tokens": 1869,
+          "total_time": 0.912436089,
+          "completion_tokens_details": {
+            "reasoning_tokens": 555
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "8fbc5371-e7df-4ee3-b195-fa87b79a52e2-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\8fbc5371-e7df-4ee3-b195-fa87b79a52e2-synthese.pdf",
+        "relativeUrl": "/documents/8fbc5371-e7df-4ee3-b195-fa87b79a52e2-synthese.pdf"
+      }
+    },
+    {
+      "id": "3fea749a-c507-436d-9b93-416325bdaa47",
+      "createdAt": "2026-03-19T00:23:08.505Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "3fea749a-c507-436d-9b93-416325bdaa47-19d02e547a801855-The-SEC-Brought-The-CFTC-To-Dinner-And-They-Orde.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\3fea749a-c507-436d-9b93-416325bdaa47-19d02e547a801855-The-SEC-Brought-The-CFTC-To-Dinner-And-They-Orde.txt",
+        "relativeUrl": "/documents/3fea749a-c507-436d-9b93-416325bdaa47-19d02e547a801855-The-SEC-Brought-The-CFTC-To-Dinner-And-They-Orde.txt"
+      },
+      "contact": {
+        "name": "----------",
+        "email": "newsletter@cryptotwits.stocktwits.com",
+        "phone": "1773866213",
+        "company": "Cryptotwits by Stocktwits"
+      },
+      "request": {
+        "subject": "The SEC Brought The CFTC To Dinner And They Ordered A 68-Page Joint Rule",
+        "type": "demande-generale",
+        "priority": "normale",
+        "summary": "Le SEC et le CFTC ont publié une règle conjointe de 68 pages clarifiant la classification des actifs cryptographiques, établissant des catégories et des safe harbours pour le mining, le staking, le wrapping et les airdrops.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "Regulator",
+          "value": "SEC"
+        },
+        {
+          "type": "Regulator",
+          "value": "CFTC"
+        },
+        {
+          "type": "Regulatory Document",
+          "value": "33-11412 & 34-105020 Release"
+        },
+        {
+          "type": "Legislation",
+          "value": "GENIUS Act"
+        },
+        {
+          "type": "Category",
+          "value": "Digital Commodities"
+        },
+        {
+          "type": "Category",
+          "value": "Digital Collectibles"
+        },
+        {
+          "type": "Category",
+          "value": "Digital Tools"
+        },
+        {
+          "type": "Category",
+          "value": "Stablecoins"
+        },
+        {
+          "type": "Category",
+          "value": "Digital Securities"
+        },
+        {
+          "type": "contact_name",
+          "value": "----------"
+        },
+        {
+          "type": "contact_email",
+          "value": "newsletter@cryptotwits.stocktwits.com"
+        },
+        {
+          "type": "contact_phone",
+          "value": "1773866213"
+        },
+        {
+          "type": "company",
+          "value": "the U"
+        },
+        {
+          "type": "request_type",
+          "value": "support"
+        },
+        {
+          "type": "priority",
+          "value": "haute"
+        }
+      ],
+      "recommendedActions": [
+        "Vérifier la classification de votre token selon les nouvelles catégories."
+      ],
+      "confidenceScore": 0.9,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.017239023,
+          "prompt_tokens": 4194,
+          "prompt_time": 0.1994077,
+          "completion_tokens": 949,
+          "completion_time": 0.982880029,
+          "total_tokens": 5143,
+          "total_time": 1.182287729,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 680
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "3fea749a-c507-436d-9b93-416325bdaa47-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\3fea749a-c507-436d-9b93-416325bdaa47-synthese.pdf",
+        "relativeUrl": "/documents/3fea749a-c507-436d-9b93-416325bdaa47-synthese.pdf"
+      }
+    },
+    {
+      "id": "c3b90e87-d86e-42ee-a818-d6ec42536444",
+      "createdAt": "2026-03-19T00:22:49.638Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "c3b90e87-d86e-42ee-a818-d6ec42536444-19d02e547a801855-The-SEC-Brought-The-CFTC-To-Dinner-And-They-Orde.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\c3b90e87-d86e-42ee-a818-d6ec42536444-19d02e547a801855-The-SEC-Brought-The-CFTC-To-Dinner-And-They-Orde.txt",
+        "relativeUrl": "/documents/c3b90e87-d86e-42ee-a818-d6ec42536444-19d02e547a801855-The-SEC-Brought-The-CFTC-To-Dinner-And-They-Orde.txt"
+      },
+      "contact": {
+        "name": "Cryptotwits by Stocktwits",
+        "email": "newsletter@cryptotwits.stocktwits.com",
+        "phone": "1773866213",
+        "company": "Cryptotwits"
+      },
+      "request": {
+        "subject": "The SEC Brought The CFTC To Dinner And They Ordered A 68-Page Joint Rule",
+        "type": "demande-generale",
+        "priority": "normale",
+        "summary": "Le SEC et le CFTC ont publié une règle conjointe de 68 pages classant les actifs crypto en cinq catégories (marchandises numériques, collections numériques, outils numériques, stablecoins et titres numériques). La règle donne des abris réglementaires aux activités de minage, staking, wrapping et airdrops, et clarifie la conformité pour les projets et les plateformes d’échange.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "Agency",
+          "value": "SEC"
+        },
+        {
+          "type": "Agency",
+          "value": "CFTC"
+        },
+        {
+          "type": "Document",
+          "value": "Release Nos. 33-11412 et 34-105020"
+        },
+        {
+          "type": "Document",
+          "value": "68-page rule"
+        },
+        {
+          "type": "Category",
+          "value": "Digital Commodities"
+        },
+        {
+          "type": "Category",
+          "value": "Digital Collectibles"
+        },
+        {
+          "type": "Category",
+          "value": "Digital Tools"
+        },
+        {
+          "type": "Category",
+          "value": "Stablecoins"
+        },
+        {
+          "type": "Category",
+          "value": "Digital Securities"
+        },
+        {
+          "type": "Asset",
+          "value": "BTC"
+        },
+        {
+          "type": "Asset",
+          "value": "ETH"
+        },
+        {
+          "type": "Asset",
+          "value": "SOL"
+        },
+        {
+          "type": "Asset",
+          "value": "ADA"
+        },
+        {
+          "type": "Asset",
+          "value": "LINK"
+        },
+        {
+          "type": "Asset",
+          "value": "XRP"
+        },
+        {
+          "type": "Asset",
+          "value": "DOT"
+        },
+        {
+          "type": "Asset",
+          "value": "AVAX"
+        },
+        {
+          "type": "Asset",
+          "value": "LTC"
+        },
+        {
+          "type": "Asset",
+          "value": "DOGE"
+        },
+        {
+          "type": "Asset",
+          "value": "SHIB"
+        },
+        {
+          "type": "Asset",
+          "value": "APT"
+        },
+        {
+          "type": "Asset",
+          "value": "BCH"
+        },
+        {
+          "type": "Asset",
+          "value": "HBAR"
+        },
+        {
+          "type": "Asset",
+          "value": "XLM"
+        },
+        {
+          "type": "Asset",
+          "value": "XTZ"
+        },
+        {
+          "type": "Asset",
+          "value": "ALGO"
+        },
+        {
+          "type": "Asset",
+          "value": "LBC"
+        },
+        {
+          "type": "Regulation",
+          "value": "GENIUS Act"
+        },
+        {
+          "type": "Regulation",
+          "value": "Federal Securities Laws"
+        },
+        {
+          "type": "Regulation",
+          "value": "Commodity Exchange Act"
+        },
+        {
+          "type": "contact_name",
+          "value": "----------"
+        },
+        {
+          "type": "contact_email",
+          "value": "newsletter@cryptotwits.stocktwits.com"
+        },
+        {
+          "type": "contact_phone",
+          "value": "1773866213"
+        },
+        {
+          "type": "company",
+          "value": "the U"
+        },
+        {
+          "type": "request_type",
+          "value": "support"
+        },
+        {
+          "type": "priority",
+          "value": "haute"
+        }
+      ],
+      "recommendedActions": [
+        "Revoir la classification des tokens de votre projet selon la nouvelle règle.",
+        "Vérifier que les airdrops et le staking sont structurés en dehors du cadre des titres.",
+        "Mettre à jour la documentation réglementaire de votre plateforme d’échange.",
+        "Surveiller les futures révisions de la règle et les directives supplémentaires du SEC et du CFTC."
+      ],
+      "confidenceScore": 0.95,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.016162675,
+          "prompt_tokens": 4230,
+          "prompt_time": 0.227464875,
+          "completion_tokens": 1436,
+          "completion_time": 1.456270156,
+          "total_tokens": 5666,
+          "total_time": 1.6837350309999999,
+          "completion_tokens_details": {
+            "reasoning_tokens": 894
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "c3b90e87-d86e-42ee-a818-d6ec42536444-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\c3b90e87-d86e-42ee-a818-d6ec42536444-synthese.pdf",
+        "relativeUrl": "/documents/c3b90e87-d86e-42ee-a818-d6ec42536444-synthese.pdf"
+      }
+    },
+    {
+      "id": "df7b5b79-8dd7-480e-829b-0f8a870feb6a",
+      "createdAt": "2026-03-19T00:17:42.058Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "df7b5b79-8dd7-480e-829b-0f8a870feb6a-19d03aafe344dd63-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\df7b5b79-8dd7-480e-829b-0f8a870feb6a-19d03aafe344dd63-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "relativeUrl": "/documents/df7b5b79-8dd7-480e-829b-0f8a870feb6a-19d03aafe344dd63-Demande-de-devis-D-veloppement-d-une-application.txt"
+      },
+      "contact": {
+        "name": "Julien Martin",
+        "email": "julien.martin@fitcoachpro.fr",
+        "phone": "06 12 34 56 78",
+        "company": "FitCoach Pro"
+      },
+      "request": {
+        "subject": "Demande de devis – Développement d’une application web",
+        "type": "devis",
+        "priority": "normale",
+        "summary": "Demande de devis pour développer une application web de coaching sportif, avec création de comptes, programmes personnalisés, suivi des performances, interface responsive, import PDF, budget 5k-8k, délai 2-3 mois.",
+        "dueDate": "2026-05-19"
+      },
+      "extractedEntities": [
+        {
+          "type": "budget",
+          "value": "5 000 à 8 000 euros"
+        },
+        {
+          "type": "deadline",
+          "value": "2 à 3 mois"
+        },
+        {
+          "type": "technology_preference",
+          "value": "à définir selon vos recommandations"
+        },
+        {
+          "type": "feature",
+          "value": "Création de comptes utilisateurs"
+        },
+        {
+          "type": "feature",
+          "value": "Gestion de programmes sportifs personnalisés"
+        },
+        {
+          "type": "feature",
+          "value": "Suivi des performances (sans tableau de bord avancé)"
+        },
+        {
+          "type": "feature",
+          "value": "Interface simple et responsive"
+        },
+        {
+          "type": "feature",
+          "value": "Importer des documents PDF contenant des programmes"
+        },
+        {
+          "type": "contact_name",
+          "value": "Julien Martin"
+        },
+        {
+          "type": "contact_email",
+          "value": "adelsidiahmed2020@gmail.com"
+        },
+        {
+          "type": "contact_phone",
+          "value": "0612345678"
+        },
+        {
+          "type": "company",
+          "value": "Gmail"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Rédiger une proposition de devis détaillant coûts, délais et technologies.",
+        "Planifier une réunion de clarification avec le client.",
+        "Préparer une évaluation des technologies adaptées."
+      ],
+      "confidenceScore": 0.92,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.017022178,
+          "prompt_tokens": 1056,
+          "prompt_time": 0.030517696,
+          "completion_tokens": 1013,
+          "completion_time": 1.029855686,
+          "total_tokens": 2069,
+          "total_time": 1.060373382,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 710
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "df7b5b79-8dd7-480e-829b-0f8a870feb6a-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\df7b5b79-8dd7-480e-829b-0f8a870feb6a-synthese.pdf",
+        "relativeUrl": "/documents/df7b5b79-8dd7-480e-829b-0f8a870feb6a-synthese.pdf"
+      }
+    },
+    {
+      "id": "bb5b97fa-fe94-4643-92a3-0a489b9dac16",
+      "createdAt": "2026-03-19T00:17:28.956Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "bb5b97fa-fe94-4643-92a3-0a489b9dac16-19d03aafe344dd63-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\bb5b97fa-fe94-4643-92a3-0a489b9dac16-19d03aafe344dd63-Demande-de-devis-D-veloppement-d-une-application.txt",
+        "relativeUrl": "/documents/bb5b97fa-fe94-4643-92a3-0a489b9dac16-19d03aafe344dd63-Demande-de-devis-D-veloppement-d-une-application.txt"
+      },
+      "contact": {
+        "name": "Julien Martin",
+        "email": "julien.martin@fitcoachpro.fr",
+        "phone": "06 12 34 56 78",
+        "company": "FitCoach Pro"
+      },
+      "request": {
+        "subject": "Demande de devis – Développement d’une application web",
+        "type": "devis",
+        "priority": "moyenne",
+        "summary": "Demande d’un devis pour le développement d’une plateforme web de coaching sportif, incluant création de comptes, gestion de programmes personnalisés, suivi de performances, import de PDF, budget estimé 5‑8k€, délai souhaité 2‑3 mois.",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "company",
+          "value": "FitCoach Pro"
+        },
+        {
+          "type": "contactName",
+          "value": "Julien Martin"
+        },
+        {
+          "type": "email",
+          "value": "julien.martin@fitcoachpro.fr"
+        },
+        {
+          "type": "phone",
+          "value": "06 12 34 56 78"
+        },
+        {
+          "type": "budget",
+          "value": "5 000 à 8 000 euros"
+        },
+        {
+          "type": "deadline",
+          "value": "2 à 3 mois"
+        },
+        {
+          "type": "product",
+          "value": "application web"
+        },
+        {
+          "type": "technology",
+          "value": "à définir selon vos recommandations"
+        },
+        {
+          "type": "contact_name",
+          "value": "Julien Martin"
+        },
+        {
+          "type": "contact_email",
+          "value": "adelsidiahmed2020@gmail.com"
+        },
+        {
+          "type": "contact_phone",
+          "value": "0612345678"
+        },
+        {
+          "type": "company",
+          "value": "Gmail"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Évaluer les exigences détaillées",
+        "Proposer un cahier des charges",
+        "Envoyer un devis détaillé"
+      ],
+      "confidenceScore": 0.9,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.016767487,
+          "prompt_tokens": 1059,
+          "prompt_time": 0.056511874,
+          "completion_tokens": 558,
+          "completion_time": 0.570396804,
+          "total_tokens": 1617,
+          "total_time": 0.626908678,
+          "completion_tokens_details": {
+            "reasoning_tokens": 272
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "bb5b97fa-fe94-4643-92a3-0a489b9dac16-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\bb5b97fa-fe94-4643-92a3-0a489b9dac16-synthese.pdf",
+        "relativeUrl": "/documents/bb5b97fa-fe94-4643-92a3-0a489b9dac16-synthese.pdf"
+      }
+    },
+    {
+      "id": "35c09306-c7a8-4d94-a68b-1ecf83a132a0",
+      "createdAt": "2026-03-19T00:07:19.798Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "35c09306-c7a8-4d94-a68b-1ecf83a132a0-19d0399fcf275a4f-1-nouvel-emploi-int-grateur-web---Croix-59-.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\35c09306-c7a8-4d94-a68b-1ecf83a132a0-19d0399fcf275a4f-1-nouvel-emploi-int-grateur-web---Croix-59-.txt",
+        "relativeUrl": "/documents/35c09306-c7a8-4d94-a68b-1ecf83a132a0-19d0399fcf275a4f-1-nouvel-emploi-int-grateur-web---Croix-59-.txt"
+      },
+      "contact": {
+        "name": "Indeed",
+        "email": "donotreply@jobalert.indeed.com",
+        "phone": null,
+        "company": "Indeed"
+      },
+      "request": {
+        "subject": "1 nouvel emploi intégrateur web - Croix (59)",
+        "type": "recrutement",
+        "priority": "normale",
+        "summary": "Alert job pour un poste d’intégrateur web à Croix (59).",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "JobTitle",
+          "value": "Intégrateur Web"
+        },
+        {
+          "type": "Location",
+          "value": "Croix (59)"
+        },
+        {
+          "type": "Company",
+          "value": "Pyramids Digital"
+        },
+        {
+          "type": "JobLink",
+          "value": "https://fr.indeed.com/rc/clk/dl?jk=c8bb516bbd08d8a7&from=ja&qd=RnZhMybXSk4M3QtTVGXWoR6r_hPf9fyf9sY0uFAxeCScU65IkVMXUZrU8rWlZ9uCWelu59E9jMyZ2-_KQr_VBdsABxOKMUqGHhOOQn55up41Vu4aS9dH_tvzuwb-B6Jr&rd=AbLHrm6GRQMtYBMzyEs2L1_MKnaSAFGAsD6kfERFt3g&tk=1jk1pjtgq217t000&alid=652303a6c742ed08ca70b67a&bb=BMo6x6JaKJaEdD_MCB_Jiuv-aUIoqQwmSaP5pW6njzcChxcesjQ1vyp76_E2mAlvvCg1LCn43sigLK831EzL0Na5RRACKsfjb5F9iOzuE2dO8s5H2ddjUeshdV3S35Dg0UwxrCYb5QWwlVXzq6abcg%3D%3D&g1tAS=true"
+        },
+        {
+          "type": "contact_name",
+          "value": "Ne Partagez Pas Cet Email"
+        },
+        {
+          "type": "contact_email",
+          "value": "donotreply@jobalert.indeed.com"
+        },
+        {
+          "type": "company",
+          "value": "des postes similaires"
+        },
+        {
+          "type": "request_type",
+          "value": "recrutement"
+        },
+        {
+          "type": "priority",
+          "value": "normale"
+        }
+      ],
+      "recommendedActions": [
+        "Consulter l’offre via le lien fourni",
+        "Mettre à jour votre CV",
+        "Répondre à l’offre"
+      ],
+      "confidenceScore": 0.9,
+      "extractionMeta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "usage": {
+          "queue_time": 0.016989046,
+          "prompt_tokens": 1846,
+          "prompt_time": 0.098811486,
+          "completion_tokens": 908,
+          "completion_time": 0.929770891,
+          "total_tokens": 2754,
+          "total_time": 1.028582377,
+          "completion_tokens_details": {
+            "reasoning_tokens": 436
+          }
+        },
+        "strict": true
+      },
+      "pdf": {
+        "filename": "35c09306-c7a8-4d94-a68b-1ecf83a132a0-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\35c09306-c7a8-4d94-a68b-1ecf83a132a0-synthese.pdf",
+        "relativeUrl": "/documents/35c09306-c7a8-4d94-a68b-1ecf83a132a0-synthese.pdf"
+      }
+    },
+    {
+      "id": "a08db5b0-c76a-4fdf-89d8-024f90b94df9",
+      "createdAt": "2026-03-18T23:32:20.350Z",
+      "status": "completed",
+      "sourceDocument": {
+        "filename": "a08db5b0-c76a-4fdf-89d8-024f90b94df9-abc123-Demande-de-devis-CRM.txt",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\a08db5b0-c76a-4fdf-89d8-024f90b94df9-abc123-Demande-de-devis-CRM.txt",
+        "relativeUrl": "/documents/a08db5b0-c76a-4fdf-89d8-024f90b94df9-abc123-Demande-de-devis-CRM.txt"
+      },
+      "contact": {
+        "name": "Camille Durand",
+        "email": "camille@example.com",
+        "phone": null,
+        "company": "automatiser le tri de nos emails clients"
+      },
+      "request": {
+        "subject": "Demande de devis CRM",
+        "type": "devis",
+        "priority": "moyenne",
+        "summary": "De: Camille Durand <camille@example.com> A: contact@demo.local Date: Wed, 18 Mar 2026 23:32:19 GMT Nous souhaitons obtenir un devis pour automatiser le tri de nos emails clients. Camille Durand camille@example.com",
+        "dueDate": null
+      },
+      "extractedEntities": [
+        {
+          "type": "contact_name",
+          "value": "Camille Durand"
+        },
+        {
+          "type": "contact_email",
+          "value": "camille@example.com"
+        },
+        {
+          "type": "company",
+          "value": "automatiser le tri de nos emails clients"
+        },
+        {
+          "type": "request_type",
+          "value": "devis"
+        },
+        {
+          "type": "priority",
+          "value": "moyenne"
+        }
+      ],
+      "recommendedActions": [
+        "Journaliser le traitement pour audit.",
+        "Transmettre la demande a l'equipe commerciale."
+      ],
+      "confidenceScore": 0.9,
+      "extractionMeta": {
+        "provider": "local",
+        "fallbackReason": "no_remote_provider_configured"
+      },
+      "pdf": {
+        "filename": "a08db5b0-c76a-4fdf-89d8-024f90b94df9-synthese.pdf",
+        "absolutePath": "C:\\Users\\adels\\Documents\\New project\\data\\documents\\a08db5b0-c76a-4fdf-89d8-024f90b94df9-synthese.pdf",
+        "relativeUrl": "/documents/a08db5b0-c76a-4fdf-89d8-024f90b94df9-synthese.pdf"
+      }
+    }
+  ]
+}

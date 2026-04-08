@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1445 >>
+stream
+BT
+/F1 11 Tf
+50 790 Td
+14 TL
+(Synthese du traitement automatise) Tj
+T* () Tj
+T* (Processus: 7984393c-aca8-4c3a-9b85-db2eee3b24c8) Tj
+T* (Date: 2026-03-26T11:02:30.038Z) Tj
+T* (Document source: 7984393c-aca8-4c3a-9b85-db2eee3b24c8-19d2a0625d86167b-Demande-de-devis-D-veloppement-d-une-application.txt) Tj
+T* () Tj
+T* (Contact) Tj
+T* (Nom: Jean Dupont) Tj
+T* (Email: jean.dupont@email.com) Tj
+T* (Telephone: 06 12 34 56 78) Tj
+T* (Entreprise: le d) Tj
+T* () Tj
+T* (Demande) Tj
+T* (Objet: Demande de devis  Developpement dune application web) Tj
+T* (Type: devis) Tj
+T* (Priorite: normale) Tj
+T* (Date limite: Non detectee) Tj
+T* () Tj
+T* (Resume) Tj
+T* (Demande de devis pour une application web avec creation de compte, consultation temps) Tj
+T* (reel, rapports PDF, integration d'une API. Projet debut mai, duree 2-3 mois.) Tj
+T* () Tj
+T* (Actions recommandees) Tj
+T* (- Confirmer la reception de la demande) Tj
+T* (- Planifier une reunion pour preciser les exigences) Tj
+T* (- Emettre un devis detaille) Tj
+T* () Tj
+T* (Entites extraites) Tj
+T* (- project_name: Developpement dune application web) Tj
+T* (- email: jean.dupont@email.com) Tj
+T* (- phone: 06 12 34 56 78) Tj
+T* (- start_date: 2026-05-01) Tj
+T* (- duration_months: 2-3) Tj
+T* (- contact_name: Jean Dupont) Tj
+T* (- contact_email: adelsidiahmed2020@gmail.com) Tj
+T* (- contact_phone: 0612345678) Tj
+T* (- company: le d) Tj
+T* (- request_type: devis) Tj
+T* (- priority: normale) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000001682 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1808
+%%EOF

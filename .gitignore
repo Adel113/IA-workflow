@@ -1,0 +1,6 @@
+.env
+.env.example
+data/gmail-token.json
+data/ocr-cache/
+*.traineddata
+node_modules/

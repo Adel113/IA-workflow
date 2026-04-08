@@ -1,0 +1,41 @@
+Objet: Demander
+De: Adel Sidi Ahmed <adelsidiahmed2020@gmail.com>
+A: Adel Sidi Ahmed <adelsidiahmed2020@gmail.com>
+Date: Thu, 2 Apr 2026 13:59:04 +0200
+
+Bonjour,
+
+
+Je souhaite obtenir un devis pour le développement d’une application web.
+
+
+Le projet consiste à créer une plateforme permettant aux utilisateurs de :
+
+
+   -
+
+   créer un compte et se connecter
+   -
+
+   consulter des données en temps réel
+   -
+
+   générer des rapports au format PDF
+
+
+Nous souhaitons également intégrer une API externe pour récupérer certaines
+données.
+
+
+Le projet devrait débuter début mai, pour une durée estimée de 2 à 3 mois.
+
+
+Pouvez-vous me faire parvenir un devis estimatif ainsi que vos
+disponibilités ?
+
+
+Cordialement,
+
+Jean Dupont
+
+jean.dupont@email.com

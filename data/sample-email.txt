@@ -1,0 +1,15 @@
+Objet: Incident critique sur le portail client
+Nom: Sophie Martin
+Societe: Nova Conseil
+Telephone: +33 6 12 34 56 78
+Date limite: 21/03/2026
+
+Bonjour,
+
+Je vous contacte car nos utilisateurs n'arrivent plus a telecharger leurs rapports depuis ce matin.
+Le message affiche une erreur 500 et la situation bloque notre equipe support.
+Pouvez-vous analyser le probleme en priorite et nous proposer un retour aujourd'hui ?
+
+Merci,
+Sophie Martin
+sophie.martin@nova-conseil.fr

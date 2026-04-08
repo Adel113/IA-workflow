@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1403 >>
+stream
+BT
+/F1 11 Tf
+50 790 Td
+14 TL
+(Synthese du traitement automatise) Tj
+T* () Tj
+T* (Processus: f810009b-21bd-4012-a29f-b1d432245e93) Tj
+T* (Date: 2026-04-02T11:00:20.810Z) Tj
+T* (Document source: f810009b-21bd-4012-a29f-b1d432245e93-19d4e0fb35d16ec9-Demander.txt) Tj
+T* () Tj
+T* (Contact) Tj
+T* (Nom: Jean Dupont) Tj
+T* (Email: jean.dupont@email.com) Tj
+T* (Telephone: Non renseigne) Tj
+T* (Entreprise: le d) Tj
+T* () Tj
+T* (Demande) Tj
+T* (Objet: Demander) Tj
+T* (Type: devis) Tj
+T* (Priorite: moyenne) Tj
+T* (Date limite: Non detectee) Tj
+T* () Tj
+T* (Resume) Tj
+T* (Demande de devis pour le developpement d'une application web comprenant creation de) Tj
+T* (compte, consultation en temps reel, generation de rapports PDF, et integration d'une) Tj
+T* (API externe, debut en debut mai, duree estimee 23 mois.) Tj
+T* () Tj
+T* (Actions recommandees) Tj
+T* (- Evaluer la faisabilite du projet) Tj
+T* (- Etablir un devis detaille) Tj
+T* (- Proposer un planning de developpement) Tj
+T* () Tj
+T* (Entites extraites) Tj
+T* (- projectScope: developpement d'une application web avec creation compte, consultation) Tj
+T* (temps reel, rapports PDF, integration API) Tj
+T* (- projectStartDate: debut mai) Tj
+T* (- projectDuration: 2-3 mois) Tj
+T* (- contact_name: Jean Dupont) Tj
+T* (- contact_email: adelsidiahmed2020@gmail.com) Tj
+T* (- company: le d) Tj
+T* (- request_type: devis) Tj
+T* (- priority: normale) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000001640 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1766
+%%EOF
